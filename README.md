@@ -1,5 +1,7 @@
 # 2022 Global Skincare Products Sales Analysis
 
+<img width="1254" height="1254" alt="Global Skincare Sales Badge" src="https://github.com/user-attachments/assets/39bdccb4-a915-4763-a232-4175128bb376" />
+
 ## Project Overview
 
 This project explores sales performance data for a skincare products business across five international markets between January and August 2022.
