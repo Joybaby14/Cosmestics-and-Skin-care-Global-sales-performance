@@ -1,5 +1,8 @@
 # 2022 Global Skincare Products Sales Analysis
 
+
+<img width="2688" height="4032" alt="organic-cosmetic-product-with-dreamy-aesthetic-fresh-background" src="https://github.com/user-attachments/assets/6741d253-8d4d-40e3-a8ff-32a42297bca1" />
+
 <img width="1254" height="1254" alt= src="https://github.com/user-attachments/assets/39bdccb4-a915-4763-a232-4175128bb376" />
 
 ## Project Overview
